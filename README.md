@@ -8,9 +8,22 @@
 
 *An accessible SwiftUI practice app for older adults and people who use VoiceOver. All examples are simulated. [English overview](#english)*
 
+## 24 秒听码演示
+
+打开声音，听听开头的两个零和跨组的两个七。动画使用固定练习码和中文合成样音，不读取短信。欢迎用真机[帮忙测试 iPhone 旁白](https://github.com/wugu380-ctrl/OneTapCodes/issues/2)。
+
+https://github.com/user-attachments/assets/28dcc0e9-409d-4520-ba4e-7a3910be3dd8
+
+[下载竖屏视频 · MP4，9.5 MB](https://github.com/wugu380-ctrl/OneTapCodes/raw/refs/heads/main/docs/OneTapCodes-Demo.mp4) · [文字版](#试一次听码练习)
+
+<details>
+<summary>查看浅色与深色界面</summary>
+
 ![浅色和深色界面预览。主卡片先显示示例服务和用途，六位练习码分成两组，下方有听码、慢读和复制按钮。列表内还有其他服务和已过期的示例。](docs/preview.png)
 
 *上图为交互原型预览。示例中的服务名称仅用于说明使用场景，本项目与所列服务无隶属或合作关系。*
+
+</details>
 
 ## 试一次听码练习
 
