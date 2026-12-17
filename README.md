@@ -10,11 +10,22 @@
 
 ## 24 秒听码演示
 
-打开声音，听听开头的两个零和跨组的两个七。动画使用固定练习码和中文合成样音，不读取短信。欢迎用真机[帮忙测试 iPhone 旁白](https://github.com/wugu380-ctrl/OneTapCodes/issues/2)。
+**开头有几个零？** 打开声音，先听一遍，再看数字。留意两组交界处的两个七，能听出它们是两位吗？
+
+https://github.com/user-attachments/assets/9cd76286-c8d9-4bfa-9760-2c83a81e52c5
+
+[下载新版竖屏演示（MP4，9.5 MB）](https://github.com/wugu380-ctrl/OneTapCodes/raw/refs/heads/main/docs/OneTapCodes-V2-Demo.mp4) · [文字版](#试一次听码练习) · [用 iPhone 实测中文旁白](https://github.com/wugu380-ctrl/OneTapCodes/issues/2)
+
+动画使用固定练习码和中文合成样音，不读取短信。实际旁白的读法和停顿需要在 iPhone 上验证。
+
+<details>
+<summary>观看第一版听码演示</summary>
 
 https://github.com/user-attachments/assets/28dcc0e9-409d-4520-ba4e-7a3910be3dd8
 
-[下载竖屏视频 · MP4，9.5 MB](https://github.com/wugu380-ctrl/OneTapCodes/raw/refs/heads/main/docs/OneTapCodes-Demo.mp4) · [文字版](#试一次听码练习)
+[下载第一版 · MP4，9.5 MB](https://github.com/wugu380-ctrl/OneTapCodes/raw/refs/heads/main/docs/OneTapCodes-Demo.mp4) · [文字版](#试一次听码练习)
+
+</details>
 
 <details>
 <summary>查看浅色与深色界面</summary>
