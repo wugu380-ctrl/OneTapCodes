@@ -41,3 +41,9 @@ OneTapCodes lets people practise identifying a service, listening to digits one 
 We welcome feedback on [Chinese button labels](https://github.com/wugu380-ctrl/OneTapCodes/issues/1), [Chinese VoiceOver on an iPhone](https://github.com/wugu380-ctrl/OneTapCodes/issues/2) and [large text on small screens](https://github.com/wugu380-ctrl/OneTapCodes/issues/3). Please use only the built-in examples and keep personal data out of reports.
 
 Open `OneTapCodes.xcodeproj` in Xcode 27.1 to try the app. On a Mac with Xcode, run `zsh ./Verify.command` to test the model and build the simulator target without signing.
+
+## 代码许可 · License
+
+本仓库中作者有权授权的项目源代码（包括 Swift 源码、测试、构建脚本和工程配置）按 [MIT 许可证](LICENSE)发布。图片、图标、设计素材和界面预览不在本次代码授权范围内。示例中的第三方名称、商标和标识归各自权利人所有。
+
+The [MIT License](LICENSE) applies to the project source code the author has the right to license, including Swift sources, tests, build scripts and project configuration. This grant excludes images, icons, design assets and previews. Third-party names, trademarks and logos belong to their respective owners.
