@@ -1,0 +1,245 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		114486DF5B4BACCF2F494106 /* DemoVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114486DF5B4BACCF2F494206 /* DemoVoice.swift */; };
+		114486DF5B4BACCF2F494105 /* DemoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114486DF5B4BACCF2F494205 /* DemoModel.swift */; };
+		114486DF5B4BACCF2F494101 /* OneTapCodesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114486DF5B4BACCF2F494201 /* OneTapCodesApp.swift */; };
+		114486DF5B4BACCF2F494102 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 114486DF5B4BACCF2F494202 /* ContentView.swift */; };
+		114486DF5B4BACCF2F494103 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 114486DF5B4BACCF2F494203 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		114486DF5B4BACCF2F494206 /* DemoVoice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoVoice.swift; sourceTree = "<group>"; };
+		114486DF5B4BACCF2F494205 /* DemoModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoModel.swift; sourceTree = "<group>"; };
+		114486DF5B4BACCF2F494201 /* OneTapCodesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OneTapCodesApp.swift; sourceTree = "<group>"; };
+		114486DF5B4BACCF2F494202 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		114486DF5B4BACCF2F494203 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		114486DF5B4BACCF2F494204 /* OneTapCodes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneTapCodes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		114486DF5B4BACCF2F494301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		114486DF5B4BACCF2F494401 = {
+			isa = PBXGroup;
+			children = (
+				114486DF5B4BACCF2F494402 /* OneTapCodes */,
+				114486DF5B4BACCF2F494403 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		114486DF5B4BACCF2F494402 /* OneTapCodes */ = {
+			isa = PBXGroup;
+			children = (
+				114486DF5B4BACCF2F494201 /* OneTapCodesApp.swift */,
+				114486DF5B4BACCF2F494202 /* ContentView.swift */,
+				114486DF5B4BACCF2F494205 /* DemoModel.swift */,
+				114486DF5B4BACCF2F494206 /* DemoVoice.swift */,
+				114486DF5B4BACCF2F494203 /* Assets.xcassets */,
+			);
+			path = OneTapCodes;
+			sourceTree = "<group>";
+		};
+		114486DF5B4BACCF2F494403 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				114486DF5B4BACCF2F494204 /* OneTapCodes.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		114486DF5B4BACCF2F494501 /* OneTapCodes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 114486DF5B4BACCF2F494902 /* Build configuration list for PBXNativeTarget "OneTapCodes" */;
+			buildPhases = (
+				114486DF5B4BACCF2F494701 /* Sources */,
+				114486DF5B4BACCF2F494301 /* Frameworks */,
+				114486DF5B4BACCF2F494702 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = OneTapCodes;
+			productName = OneTapCodes;
+			productReference = 114486DF5B4BACCF2F494204 /* OneTapCodes.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		114486DF5B4BACCF2F494601 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					114486DF5B4BACCF2F494501 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 114486DF5B4BACCF2F494901 /* Build configuration list for PBXProject "OneTapCodes" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", en, Base,);
+			mainGroup = 114486DF5B4BACCF2F494401;
+			productRefGroup = 114486DF5B4BACCF2F494403 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				114486DF5B4BACCF2F494501 /* OneTapCodes */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		114486DF5B4BACCF2F494701 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				114486DF5B4BACCF2F494101 /* OneTapCodesApp.swift in Sources */,
+				114486DF5B4BACCF2F494102 /* ContentView.swift in Sources */,
+				114486DF5B4BACCF2F494105 /* DemoModel.swift in Sources */,
+				114486DF5B4BACCF2F494106 /* DemoVoice.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		114486DF5B4BACCF2F494702 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				114486DF5B4BACCF2F494103 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		114486DF5B4BACCF2F494801 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		114486DF5B4BACCF2F494802 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		114486DF5B4BACCF2F494803 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "验证码";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OneTapCodesDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		114486DF5B4BACCF2F494804 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "验证码";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.OneTapCodesDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		114486DF5B4BACCF2F494901 /* Build configuration list for PBXProject "OneTapCodes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				114486DF5B4BACCF2F494801 /* Debug */,
+				114486DF5B4BACCF2F494802 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		114486DF5B4BACCF2F494902 /* Build configuration list for PBXNativeTarget "OneTapCodes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				114486DF5B4BACCF2F494803 /* Debug */,
+				114486DF5B4BACCF2F494804 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 114486DF5B4BACCF2F494601 /* Project object */;
+}

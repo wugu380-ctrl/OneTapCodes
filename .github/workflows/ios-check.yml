@@ -1,0 +1,24 @@
+name: Check iOS prototype
+'on':
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Swift tests and iOS Simulator build
+    runs-on: xcode-27
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify Xcode 27 and iOS 27 SDK
+        run: |
+          xcodebuild -version | tee "$RUNNER_TEMP/xcode-version.txt"
+          grep -Eq '^Xcode 27([.]|$)' "$RUNNER_TEMP/xcode-version.txt"
+          swift --version
+          sdk=$(xcrun --sdk iphonesimulator --show-sdk-version)
+          echo "iOS Simulator SDK $sdk"
+          [[ "$sdk" == 27.* ]]
+      - name: Test Swift model and compile without signing
+        run: zsh ./Verify.command
