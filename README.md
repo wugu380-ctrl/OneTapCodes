@@ -1,19 +1,43 @@
 # OneTapCodes · 验证码练习
 
-这是一款面向长辈和视障用户的 SwiftUI 交互原型。所有服务名称和数字均为固定练习样例。应用不读取短信，不连接真实账号，也不收集或上传验证码。
+**当旁白读到两个连续的零，你能听出是两个吗？**
 
-## 在 Windows 上发起检查
+对第一次用手机登录的人来说，认出是哪项服务、听清每一位数字、知道接下来按哪里，都可能比输入数字更难。OneTapCodes 是为长辈和视障用户设计的 SwiftUI 练习原型。我们想先把这三步做清楚。
 
-1. 先核对 GitHub 账户的 [Actions 用量和账单](https://docs.github.com/en/actions/concepts/billing-and-usage)。私有仓库的 macOS 任务会消耗额度，超出额度可能收费。
-2. 在仓库中打开 **Actions → Check iOS prototype → Run workflow**，选择默认分支并运行。只有手动操作会触发这项检查。
-3. 在运行记录里查看 Xcode 和 iOS 模拟器 SDK 的版本、Swift 测试及模拟器编译结果。作业超时为 15 分钟。
+**[看图提一句建议](https://github.com/wugu380-ctrl/OneTapCodes/issues/1) · [帮忙实测中文旁白](https://github.com/wugu380-ctrl/OneTapCodes/issues/2) · [检查最大字号](https://github.com/wugu380-ctrl/OneTapCodes/issues/3)**
 
-## 验证内容
+*An accessible SwiftUI practice app for older adults and people who use VoiceOver. All examples are simulated. [English overview](#english)*
 
-- 工作流使用 GitHub 的 `xcode-27` 运行器，检查 Xcode 与 iOS 模拟器 SDK 的主版本是否均为 27。
-- `zsh ./Verify.command` 先执行 Swift 数据模型测试，再编译通用 iOS 模拟器目标。无须 Apple 账号或签名证书。
-- 如有安装了相应 Xcode 的 Mac，也可以在仓库根目录执行相同命令，或使用 Xcode 打开 `OneTapCodes.xcodeproj`。
+![浅色和深色界面预览。主卡片先显示示例服务和用途，六位练习码分成两组，下方有听码、慢读和复制按钮。列表内还有其他服务和已过期的示例。](docs/preview.png)
 
-## 仍需真机验收
+*上图为交互原型预览。示例中的服务名称仅用于说明使用场景，本项目与所列服务无隶属或合作关系。*
 
-编译不会生成可安装到 iPhone 的签名包。真机测试时请重点检查旁白逐位朗读和焦点顺序、最大字号、减少透明度与动态效果、深色外观以及旧系统兼容性。
+## 试一次听码练习
+
+1. 选「模拟接收」→「听码练习」。第一次会看到 `007 711`。
+2. 点「听码」，再点「慢读」。开头的两个零、跨组的两个七，哪一处最容易听漏？
+3. 点「隐藏全部验证码」，再模拟接收一次。此时旁白应提示数字已隐藏，不能念出数字。
+
+内置 6 类共 12 组固定样例，离线运行，不读取短信、不连接真实账号。示例数字不能用于登录。点击复制会替换本机剪贴板内容，最长保留 60 秒，且不会超过样例的有效期。
+
+## 怎么参与
+
+只看预览也能帮忙。在 [#1](https://github.com/wugu380-ctrl/OneTapCodes/issues/1) 留一句「我以为这个按钮会……」就能帮助改进中文文案。有设备的朋友也可以直接在 [#2](https://github.com/wugu380-ctrl/OneTapCodes/issues/2) 或 [#3](https://github.com/wugu380-ctrl/OneTapCodes/issues/3) 记录观察到的问题。
+
+请只使用内置样例。不要在公开反馈中上传真实验证码、电话号码、短信截图或包含私人通知的录屏。
+
+## 运行和验证
+
+- **运行界面**　用 Xcode 27.1 打开 `OneTapCodes.xcodeproj`，选择 `OneTapCodes` 和一台 iPhone 模拟器。部署目标为 iOS 16。
+- **测试数据模型**　在仓库根目录运行 `swift test`。模型见 [DemoModel.swift](OneTapCodes/DemoModel.swift)，语音逻辑见 [DemoVoice.swift](OneTapCodes/DemoVoice.swift)。
+- **完整编译检查**　在已安装 Xcode 的 Mac 上运行 `zsh ./Verify.command`。维护者也可在 [GitHub Actions](https://github.com/wugu380-ctrl/OneTapCodes/actions/workflows/ios-check.yml) 手动运行相同检查。
+
+[首次构建记录](https://github.com/wugu380-ctrl/OneTapCodes/actions/runs/49956912196)使用 Xcode 27.1、Swift 6.4 和 iOS Simulator SDK 27.1。12 项模型测试全部通过，未签名的模拟器构建成功。真机旁白、最大字号和旧系统兼容性仍待验证。
+
+## English
+
+OneTapCodes lets people practise identifying a service, listening to digits one at a time and replaying them in groups. It runs offline with 12 fixed examples. It never reads SMS or connects to real accounts. The numbers cannot be used to sign in.
+
+We welcome feedback on [Chinese button labels](https://github.com/wugu380-ctrl/OneTapCodes/issues/1), [Chinese VoiceOver on an iPhone](https://github.com/wugu380-ctrl/OneTapCodes/issues/2) and [large text on small screens](https://github.com/wugu380-ctrl/OneTapCodes/issues/3). Please use only the built-in examples and keep personal data out of reports.
+
+Open `OneTapCodes.xcodeproj` in Xcode 27.1 to try the app. On a Mac with Xcode, run `zsh ./Verify.command` to test the model and build the simulator target without signing.
